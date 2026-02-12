@@ -44,34 +44,52 @@ The number of your chosen topic: `#`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+The purpose of this survey is to identify the key factors contributing to high turnover at a large tech company. The survey aims to learn the emmployees' job satisfaction, management experience, compensation, and workload in order to inform the development of effective retention strategies.
+
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+- **Target population:** Current and recently departed employees of the company.
+- **Sampling frame:** The company’s HR records.
+- **Sampling units:** Individual employees listed in the HR records.
+- **Observational units:** Survey responses given by individual employees.
+
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+1.	How satisfied were you with your role at the company overall? (Very satisfied → Very dissatisfied)
+2.	How manageable was your workload in your position? (Very manageable → Not manageable at all)
+3.	How satisfied were you with your compensation and benefits relative to your responsibilities?
+4.	To what extent did you feel supported by your direct manager?
+5.	How clear were opportunities for career growth or promotion?
+6.	Did you feel your work was valued and recognized by the company?
+7.  Did you receive regular and constructive feedback on your performance?
+8.  How transparent were company decisions that impacted your team?
+9.	What was the primary reason you considered leaving or decided to leave your role? (Multiple choice + other)
+10.	What one change would most improve employee retention at your level? (Open-ended)
+
 ```
 
 ## Part B - Survey Evaluation:
 
 Identify and describe survey features:
 
-```
-write your answer here
+
+```1. Sample type: Cross-sectional, stratified probability survey (GUESS).
+2. Sample size: 16 149 respondents.
+3. Target population: People aged 15+ living in private households in Canada’s ten provinces (territories and institutions excluded).
+4. Sampling frame: Combined random-digit-dial landline and mobile phone numbers (GUESS).
+5. Survey mode(s): Computer-assisted telephone interviews and a self-administered web questionnaire.
+6. Timeline: Fieldwork ran from September to December 2018.
+7. Response rate: Approximately 40–50 % overall (GUESS).
+8. Weights: Survey weights adjust for selection probabilities and non-response (GUESS).
+9. Data processing: Responses captured electronically, coded and edited for consistency (GUESS).
+10. Cleaning, imputation, etc.: Missing or inconsistent values corrected using deterministic edits and donor-based imputation (GUESS).
+11. Sources of error: Sampling, coverage, non-response, recall/social-desirability bias and mode effects.
+12. Limitations, known biases, etc.: Results are not comparable with earlier cycles due to the new online mode; excludes territorial and institutional populations; self-reported volunteering may be overstated.
+13. Link to documentation and any additional sources used: https://www150.statcan.gc.ca/n1/en/catalogue/45250011
 ```
 
 ## Rubric
